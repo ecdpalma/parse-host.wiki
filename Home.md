@@ -2,6 +2,10 @@
 
 This is a Vagrant and Ansible project used to manage (create, update, restart, etc) boxes in VirtualBox and DigitalOcean and provision them with the dependencies needed to run [parse-server](https://github.com/ParsePlatform/parse-server/) and the [parse-dashboard](https://github.com/ParsePlatform/parse-dashboard).
 
+# Requirements
+
+`ansible-galaxy collection install community.digitalocean`
+
 # Environments
 
 All environments are fedora-25.
